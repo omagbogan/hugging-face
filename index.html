@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Hugging Face - Plateforme IA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Hugging Face</h1>
+<p>Le GitHub de l'intelligence artificielle</p>
+</header>
+
+<div class="container">
+
+<section>
+<p>
+Hugging Face est souvent décrit comme le « GitHub de l'intelligence artificielle ». C'est la plateforme de référence où la communauté mondiale de l'IA (chercheurs, développeurs et entreprises) partage des modèles, des jeux de données et des applications.
+</p>
+
+<p>Voici les piliers principaux de cet écosystème :</p>
+</section>
+
+<section>
+<h2>1. Le "Hub" (La plateforme de partage)</h2>
+
+<p>C'est un immense répertoire centralisé qui héberge :</p>
+
+<p>
+Les Modèles : Des milliers de modèles pré-entraînés pour le texte (comme Llama ou Mistral), l'image (Stable Diffusion), l'audio ou même la vidéo.
+</p>
+
+<p>
+Les Datasets : Des bibliothèques de données massives pour entraîner de nouveaux modèles.
+</p>
+
+<p>
+Les Spaces : Des démos interactives qui permettent de tester des modèles directement dans le navigateur sans écrire une ligne de code.
+</p>
+</section>
+
+<section>
+<h2>2. Les Bibliothèques Open Source</h2>
+
+<p>
+Hugging Face a démocratisé l'IA grâce à des outils de programmation très populaires :
+</p>
+
+<p>
+transformers : La bibliothèque phare qui permet de télécharger et d'utiliser les modèles d'IA les plus avancés avec seulement quelques lignes de code (Python).
+</p>
+
+<p>
+diffusers : Spécialisée dans les modèles de génération d'images.
+</p>
+
+<p>
+datasets : Pour manipuler et préparer facilement les données d'entraînement.
+</p>
+</section>
+
+<section>
+<h2>3. Une approche "Open Science"</h2>
+
+<p>
+Contrairement à des entreprises comme OpenAI ou Google qui gardent souvent leurs modèles fermés, Hugging Face prône l'ouverture. Ils permettent à n'importe quel développeur d'accéder à des technologies de pointe qui, auparavant, étaient réservées aux géants de la tech.
+</p>
+</section>
+
+<section>
+<h2>Pourquoi est-ce important pour un développeur ?</h2>
+
+<p>
+Si tu souhaites intégrer une fonctionnalité d'IA dans un projet (par exemple, une analyse de sentiment, de la reconnaissance d'objets ou un chatbot), tu n'as pas besoin d'entraîner ton propre modèle. Tu peux simplement te rendre sur Hugging Face, trouver un modèle performant déjà entraîné, et l'utiliser via leur API ou en local sur ta machine.
+</p>
+
+<p>
+Souhaiteriez-vous voir un exemple de code simple en Python pour charger un modèle de texte depuis Hugging Face ?
+</p>
+</section>
+
+<section>
+<h2>Les aspects plus techniques et pratiques qui font sa force</h2>
+
+<h3>1. La bibliothèque transformers : Le couteau suisse</h3>
+
+<p>
+C'est le cœur de l'écosystème. Elle permet d'utiliser des modèles de pointe (NLP, Vision, Audio) avec une architecture unifiée. Peu importe que le modèle vienne de Google, Meta ou d'un chercheur indépendant, le code pour l'utiliser reste quasiment le même.
+</p>
+
+<p>
+Pipeline API : En trois lignes de code, tu peux créer un objet "pipeline" pour faire de la traduction, de l'analyse de sentiments ou de la génération de texte.
+</p>
+
+<p>
+Interopérabilité : Elle fonctionne aussi bien avec PyTorch, TensorFlow qu'JAX. Tu peux entraîner un modèle avec l'un et l'utiliser avec l'autre.
+</p>
+
+<h3>2. Le concept de "Model Hub"</h3>
+
+<p>
+Le Hub fonctionne avec Git (et Git LFS pour les gros fichiers). Chaque modèle a son propre dépôt avec :
+</p>
+
+<p>
+Model Card : Une documentation cruciale qui explique comment le modèle a été entraîné, ses limites et ses biais éthiques.
+</p>
+
+<p>
+Inference API : Hugging Face héberge souvent une API gratuite pour tester le modèle immédiatement via des requêtes HTTP (JSON), sans rien installer sur ta machine.
+</p>
+
+<h3>3. Les "Spaces" : Déployer en 2 minutes</h3>
+
+<p>
+Les Spaces permettent d'héberger des applications de démonstration.
+</p>
+
+<p>
+Ils utilisent souvent Gradio ou Streamlit (des bibliothèques Python pour créer des interfaces web rapidement).
+</p>
+
+<p>
+C'est l'endroit idéal pour montrer un prototype à un client ou à la communauté sans gérer de serveurs complexes.
+</p>
+
+<h3>4. L'écosystème au-delà du texte</h3>
+
+<p>
+Si Hugging Face a commencé avec le texte (NLP), ils dominent maintenant d'autres domaines :
+</p>
+
+<p>
+Computer Vision : Modèles de segmentation d'image, détection d'objets (YOLO, ViT).
+</p>
+
+<p>
+Audio : Transcription (Whisper), synthèse vocale.
+</p>
+
+<p>
+Multimodal : Modèles qui comprennent à la fois les images et le texte (comme ceux utilisés pour générer des légendes de photos).
+</p>
+
+<h3>5. Tokenizers : La rapidité avant tout</h3>
+
+<p>
+Avant qu'un texte ne soit compris par l'IA, il doit être transformé en nombres (tokens). Hugging Face propose une bibliothèque tokenizers écrite en Rust, ce qui la rend extrêmement rapide pour traiter des millions de lignes de texte en quelques secondes.
+</p>
+</section>
+
+<section>
+<h2>Concrètement, pour un projet</h2>
+
+<p>
+Au lieu de payer des abonnements coûteux à des APIs fermées, tu peux souvent trouver sur Hugging Face un modèle "Open Source" équivalent que tu peux héberger toi-même ou utiliser via leurs solutions cloud (Inference Endpoints).
+</p>
+</section>
+
+</div>
+
+<footer>
+<p>Présentation de la plateforme Hugging Face</p>
+</footer>
+
+</body>
+</html>
